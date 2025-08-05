@@ -1,0 +1,188 @@
+body {
+    width: 100%;
+    height: 100vh;
+    background-image: url('netflix.jpg');
+    background-size: cover;
+    padding: 0;
+    margin: 0;
+    backdrop-filter: brightness(0.4);
+}
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* Important for responsiveness */
+}
+
+.img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.form {
+    width: 411px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 9px;
+    background-color: rgba(0, 0, 0, 0.732);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.box {
+    width: 100%;
+}
+
+.hedding {
+    font-family: system-ui;
+    margin-top: 0;
+    color: whitesmoke;
+}
+
+.input {
+    width: 100%;
+    height: 47px;
+    background-color: rgba(0, 0, 0, 0.801);
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    color: #e5e5e5;
+    padding-left: 15px;
+}
+
+.button {
+    width: 100%;
+    height: 40px;
+    font-weight: 700;
+    font-family: system-ui;
+    background-color: rgb(173, 0, 0);
+    border: 0;
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+.or {
+    font-family: sans-serif;
+    color: gray;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.button2 {
+    width: 100%;
+    height: 40px;
+    font-weight: 700;
+    font-family: system-ui;
+    background-color: rgba(128, 128, 128, 0.596);
+    border: 0;
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+.forgot {
+    font-family: system-ui;
+    color: aliceblue;
+    font-size: 15px;
+}
+
+.label {
+    color: #e5e5e5;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+.sign {
+    font-family: system-ui;
+    color: gray;
+    font-size: 15px;
+    margin-top: 9px;
+    margin-bottom: 21px;
+}
+
+.bold {
+    color: rgba(240, 248, 255, 0.879);
+    font-size: 16px;
+}
+
+.more {
+    font-size: 12px;
+    font-family: sans-serif;
+    color: gray;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 71, 203);
+}
+
+/* ===================== MEDIA QUERY ======================= */
+
+@media (max-width: 768px) {
+    .form {
+        width: 95%;
+        margin: 0 10px;
+        padding: 20px;
+    }
+
+    .img {
+        width: 120px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    .input, .button, .button2 {
+        height: 42px;
+    }
+
+    .box {
+        width: 100%;
+    }
+
+    .hedding {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .sign, .forgot, .more {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .form {
+        padding: 15px;
+    }
+
+    .hedding {
+        font-size: 24px;
+    }
+
+    .input, .button, .button2 {
+        height: 38px;
+        font-size: 14px;
+    }
+
+    .bold {
+        font-size: 14px;
+    }
+
+    .more {
+        font-size: 11px;
+    }
+
+    .label {
+        font-size: 14px;
+    }
+}
